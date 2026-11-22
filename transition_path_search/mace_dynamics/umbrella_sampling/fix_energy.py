@@ -2,7 +2,7 @@ from ase.calculators.singlepoint import SinglePointCalculator
 from ase.io import read, write
 
 # Load all frames from your file
-frames = read('traj_window_00_cv_-4.07.traj', index=':')
+frames = read('cv_-0.1_k_5000.0.traj', index=':')
 
 for atoms in frames:
   if atoms.calc is not None and 'energy' in atoms.calc.results:
@@ -21,4 +21,4 @@ for atoms in frames:
   if 'energy' in atoms.info:
     atoms.info['energy'] = float(atoms.info['energy'])
 
-write('traj_window_00_cv_-4.07.traj', frames)
+write('cv_-0.1_k_5000.0.traj', frames)

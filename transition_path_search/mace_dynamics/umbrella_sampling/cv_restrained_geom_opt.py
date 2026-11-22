@@ -12,22 +12,21 @@ import os
 # 1. Initialize MACE calculator (shared across all windows)
 calculator = mace_off(model='medium', device='cuda')
 
-# 2. Load NEB images/path (replace 'neb_path.traj' with your actual NEB file, 
-#    or pass a list of image filenames like ['image_00.xyz', 'image_01.xyz', ...])
 #neb_images = read('NEB_aspirin_hydrolysis.traj', index=':')  # Reads all images along the path
-neb_images = read('traj_window_12_cv_-0.73.traj', index=':')  # Reads all images along the path
+neb_images = read('traj_files/traj_window_65_cv_0.47.traj', index=':')  # Reads all images along the path
 
 print(f"Loaded {len(neb_images)} NEB windows to run.")
 
 # Common setup constants
-kappa = 1000.0
+kappa = 4000.0
 total_steps = 10000  # Adjust steps per window as needed (e.g., 10k steps = 5 ps at 0.5 fs)
 timestep = 0.5        # fs
 
-os.makedirs("optimized_geometry_around_ts", exist_ok=True)
-os.makedirs("colvar_around_ts", exist_ok=True)
+#os.makedirs("single_runs", exist_ok=True)
+#os.makedirs("colvar_single_runs", exist_ok=True)
 
-CVs = np.round(np.arange(-0.75, 0.75, 0.05), 2)
+CVs = np.round(np.arange(-0.80, 0.85, 0.05), 2)
+#CVs = np.array([-0.10])
 
 #for i, img in enumerate(neb_images):
 for i in CVs:
@@ -64,10 +63,10 @@ for i in CVs:
     MaxwellBoltzmannDistribution(neb_images[0], temperature_K=300)
 
     # Unique filenames for this window based on its target CV
-    colvar_filename = f"colvar_around_ts/COLVAR_window_{i:.2f}_cv_{target_cv:.2f}.dat"
-    traj_filename = f"optimized_geometry_around_ts/geom_traj_window_{i:.2f}_cv_{target_cv:.2f}.traj"
-    #colvar_filename = f"COLVAR_window_36_cv_{target_cv:.2f}.dat"
-    #traj_filename = f"traj_window_36_cv_{target_cv:.2f}.traj"
+    #colvar_filename = f"colvar_around_ts/COLVAR_window_{i:.2f}_cv_{target_cv:.2f}.dat"
+    #traj_filename = f"optimized_geometry_around_ts/geom_traj_window_{i:.2f}_cv_{target_cv:.2f}.traj"
+    colvar_filename = f"colvar_random.dat"
+    traj_filename = f"cv_{CVs[0]}_k_{kappa}.traj"
 
     # PLUMED configuration for this specific window
     plumed_setup = [
@@ -88,8 +87,7 @@ for i in CVs:
         input=plumed_setup,
         timestep=timestep * units.fs,
         kT=300 * units.kB,
-        atoms=neb_images[0],
-        log=f"logss/plumed_window_{i:.2f}.log"
+        atoms=neb_images[0]
     )
 
     # Setup Geometry Optimization
@@ -101,7 +99,8 @@ for i in CVs:
     # Run the umbrella sampling simulation for this window
     try:
         opt.run(fmax=0.01)
-        write(f"optimized_geometry_around_ts/window_{i:.2f}_cv_{target_cv:.2f}.xyz", neb_images[0])
+        print(i)
+        write(f"cv_{i}_k_{kappa}.xyz", neb_images[0])
         print(f"Successfully finished window {i+1}")
     except Exception as e:
         print(f"Error encountered in window {i+1}: {e}")
