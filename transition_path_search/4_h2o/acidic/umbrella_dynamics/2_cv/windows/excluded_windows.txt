@@ -1,0 +1,44 @@
+# Round-1 windows excluded from the analysis: H23 lost all oxygen coordination (h_coord < 0.6,
+# computed over every acceptor O 6,8,9,11,21,24,28,31) in at least one frame, i.e. the proton was stranded.
+# These were run before the proton wall existed; their regions are refilled in windows_gaps/.
+COLVAR_window_000_cv1_-0.01_cv2_0.02.dat
+COLVAR_window_001_cv1_-0.01_cv2_0.30.dat
+COLVAR_window_002_cv1_-0.01_cv2_0.52.dat
+COLVAR_window_003_cv1_-0.00_cv2_0.76.dat
+COLVAR_window_004_cv1_-0.00_cv2_1.00.dat
+COLVAR_window_016_cv1_0.29_cv2_-0.01.dat
+COLVAR_window_017_cv1_0.29_cv2_0.24.dat
+COLVAR_window_018_cv1_0.29_cv2_0.48.dat
+COLVAR_window_019_cv1_0.29_cv2_0.73.dat
+COLVAR_window_020_cv1_0.29_cv2_1.00.dat
+COLVAR_window_021_cv1_0.29_cv2_-0.26.dat
+COLVAR_window_022_cv1_0.29_cv2_-0.50.dat
+COLVAR_window_064_cv1_1.09_cv2_0.04.dat
+COLVAR_window_065_cv1_1.09_cv2_0.32.dat
+COLVAR_window_066_cv1_1.09_cv2_0.53.dat
+COLVAR_window_067_cv1_1.09_cv2_0.76.dat
+COLVAR_window_068_cv1_1.09_cv2_0.99.dat
+COLVAR_window_096_cv1_1.53_cv2_0.05.dat
+COLVAR_window_097_cv1_1.53_cv2_0.31.dat
+COLVAR_window_098_cv1_1.53_cv2_0.53.dat
+COLVAR_window_099_cv1_1.53_cv2_0.75.dat
+COLVAR_window_100_cv1_1.53_cv2_1.00.dat
+COLVAR_window_112_cv1_-0.25_cv2_0.02.dat
+COLVAR_window_113_cv1_-0.25_cv2_0.30.dat
+COLVAR_window_114_cv1_-0.25_cv2_0.52.dat
+COLVAR_window_115_cv1_-0.25_cv2_0.76.dat
+COLVAR_window_116_cv1_-0.25_cv2_1.00.dat
+COLVAR_window_128_cv1_-0.49_cv2_0.06.dat
+COLVAR_window_129_cv1_-0.48_cv2_0.29.dat
+COLVAR_window_130_cv1_-0.48_cv2_0.52.dat
+COLVAR_window_131_cv1_-0.48_cv2_0.76.dat
+COLVAR_window_132_cv1_-0.48_cv2_1.00.dat
+COLVAR_window_145_cv1_-0.78_cv2_0.30.dat
+COLVAR_window_146_cv1_-0.78_cv2_0.53.dat
+COLVAR_window_147_cv1_-0.77_cv2_0.75.dat
+COLVAR_window_148_cv1_-0.77_cv2_0.99.dat
+COLVAR_window_160_cv1_-1.02_cv2_-0.01.dat
+COLVAR_window_161_cv1_-1.03_cv2_0.30.dat
+COLVAR_window_162_cv1_-1.02_cv2_0.53.dat
+COLVAR_window_163_cv1_-1.02_cv2_0.75.dat
+COLVAR_window_164_cv1_-1.02_cv2_0.99.dat

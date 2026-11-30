@@ -1,0 +1,58 @@
+/usr/local/lib/python3.12/dist-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+/usr/local/lib/python3.12/dist-packages/mace/calculators/mace.py:274: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using MACE-OFF23 MODEL for MACECalculator with /root/.cache/mace/MACE-OFF23_medium.model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+cv1 grid [-1.5, -1.25, -1.0, -0.75, -0.5, -0.25, 0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5]
+cv2 grid [-2.75, -2.5, -2.25, -2.0, -1.75, -1.5, -1.25, -1.0, -0.75, -0.5, -0.25, 0.0, 0.25, 0.5, 0.75, 1.0]
+shard 1/13: columns [-1.25]
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-2.75_k_200: cv1=-1.358 cv2=-2.703 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-2.50_k_200: cv1=-1.353 cv2=-2.500 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-2.25_k_200: cv1=-1.363 cv2=-2.316 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-2.00_k_200: cv1=-1.361 cv2=-2.177 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-1.75_k_200: cv1=-1.357 cv2=-2.053 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-1.50_k_200: cv1=-1.452 cv2=-1.779 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-1.25_k_200: cv1=-1.454 cv2=-1.613 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-1.00_k_200: cv1=-1.443 cv2=-1.496 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-0.75_k_200: cv1=-1.446 cv2=-1.390 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-0.50_k_200: cv1=-1.438 cv2=-1.302 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_-0.25_k_200: cv1=-1.434 cv2=-1.217 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_+0.00_k_200: cv1=-1.442 cv2=-1.129 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_+0.25_k_200: cv1=-1.438 cv2=-1.037 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_+0.50_k_200: cv1=-1.447 cv2=-0.942 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_+0.75_k_200: cv1=-1.386 cv2=-0.304 converged=True
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cv1_-1.25_cv2_+1.00_k_200: cv1=-1.387 cv2=-0.260 converged=True

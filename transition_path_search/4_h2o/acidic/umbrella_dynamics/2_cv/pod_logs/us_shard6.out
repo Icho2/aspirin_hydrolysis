@@ -1,0 +1,91 @@
+/usr/local/lib/python3.12/dist-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+/usr/local/lib/python3.12/dist-packages/mace/calculators/mace.py:274: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+/workspace/2_cv/umbrella_sampling.py:140: DeprecationWarning: Use thermalize_momenta
+  MaxwellBoltzmannDistribution(img, temperature_K=300)
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+/usr/local/lib/python3.12/dist-packages/ase/md/langevin.py:102: FutureWarning: The implementation of `fixcm=True` in `Langevin` does not strictly sample the correct NVT distributions. The deviations are typically small for large systems but can be more pronounced for small systems. Use `fixcm=False` together with `ase.constraints.FixCom`. `fixcm` is deprecated since ASE 3.28.0 and will be removed in a future release.
+  warnings.warn(msg, FutureWarning)
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Found 208 .xyz windows in optimized_structures/k_2000 (shard 6/16)
+Outputs -> windows | kappa = 200.0,200.0 | steps = 10000 | dt = 0.5 fs
+Using MACE-OFF23 MODEL for MACECalculator with /root/.cache/mace/MACE-OFF23_medium.model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+
+--- Window 6 (7 of 208): cv1_+0.00_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.642 - 1.659 = -0.017 | cv2 = 0.962 - 1.455 = -0.493
+Successfully finished window 6
+
+--- Window 22 (23 of 208): cv1_+0.25_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.355 - 1.065 = +0.290 | cv2 = 2.244 - 2.745 = -0.501
+Successfully finished window 22
+
+--- Window 38 (39 of 208): cv1_+0.50_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.514 - 0.994 = +0.520 | cv2 = 0.976 - 1.462 = -0.485
+Successfully finished window 38
+
+--- Window 54 (55 of 208): cv1_+0.75_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.774 - 0.986 = +0.788 | cv2 = 0.968 - 1.447 = -0.479
+Successfully finished window 54
+
+--- Window 70 (71 of 208): cv1_+1.00_cv2_-0.50_k_2000.xyz ---
+cv1 = 2.209 - 1.122 = +1.087 | cv2 = 0.957 - 1.434 = -0.478
+Successfully finished window 70
+
+--- Window 86 (87 of 208): cv1_+1.25_cv2_-0.50_k_2000.xyz ---
+cv1 = 2.317 - 1.000 = +1.316 | cv2 = 0.960 - 1.422 = -0.462
+Successfully finished window 86
+
+--- Window 102 (103 of 208): cv1_+1.50_cv2_-0.50_k_2000.xyz ---
+cv1 = 2.531 - 0.998 = +1.533 | cv2 = 0.950 - 1.416 = -0.466
+Successfully finished window 102
+
+--- Window 118 (119 of 208): cv1_-0.25_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.549 - 1.807 = -0.258 | cv2 = 0.966 - 1.478 = -0.513
+Successfully finished window 118
+
+--- Window 134 (135 of 208): cv1_-0.50_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.484 - 1.968 = -0.485 | cv2 = 0.971 - 1.486 = -0.515
+Successfully finished window 134
+
+--- Window 150 (151 of 208): cv1_-0.75_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.526 - 2.304 = -0.778 | cv2 = 0.986 - 1.494 = -0.508
+Successfully finished window 150
+
+--- Window 166 (167 of 208): cv1_-1.00_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.505 - 2.522 = -1.017 | cv2 = 0.988 - 1.497 = -0.510
+Successfully finished window 166
+
+--- Window 182 (183 of 208): cv1_-1.25_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.568 - 2.834 = -1.266 | cv2 = 0.973 - 1.459 = -0.486
+Successfully finished window 182
+
+--- Window 198 (199 of 208): cv1_-1.50_cv2_-0.50_k_2000.xyz ---
+cv1 = 1.459 - 2.966 = -1.507 | cv2 = 0.985 - 1.516 = -0.531
+Successfully finished window 198

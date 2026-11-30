@@ -1,0 +1,37 @@
+/usr/local/lib/python3.12/dist-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Found 4 .xyz windows in optimized_structures/k_4000
+Outputs -> output_k_4000_ts | kappa = 4000.0 | steps = 10000 | dt = 0.5 fs
+Using MACE-OFF23 MODEL for MACECalculator with /root/.cache/mace/MACE-OFF23_medium.model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+/usr/local/lib/python3.12/dist-packages/mace/calculators/mace.py:274: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+
+--- Window 0 (1 of 4): cv_0.4_k_4000.0.xyz ---
+d_break=1.747, d_form=1.367 -> Target CV=0.380
+/workspace/us/umbrella_sampling.py:95: DeprecationWarning: Use thermalize_momenta
+  MaxwellBoltzmannDistribution(img, temperature_K=300)
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/workspace/plumed_env/lib/libplumedKernel.so" +++
+/usr/local/lib/python3.12/dist-packages/ase/md/langevin.py:102: FutureWarning: The implementation of `fixcm=True` in `Langevin` does not strictly sample the correct NVT distributions. The deviations are typically small for large systems but can be more pronounced for small systems. Use `fixcm=False` together with `ase.constraints.FixCom`. `fixcm` is deprecated since ASE 3.28.0 and will be removed in a future release.
+  warnings.warn(msg, FutureWarning)
+Successfully finished window 0
+
+--- Window 1 (2 of 4): cv_0.5_k_4000.0.xyz ---
+d_break=1.809, d_form=1.346 -> Target CV=0.463
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/workspace/plumed_env/lib/libplumedKernel.so" +++
+Successfully finished window 1
+
+--- Window 2 (3 of 4): cv_0.42_k_4000.0.xyz ---
+d_break=1.760, d_form=1.363 -> Target CV=0.396
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/workspace/plumed_env/lib/libplumedKernel.so" +++
+Successfully finished window 2
+
+--- Window 3 (4 of 4): cv_0.54_k_4000.0.xyz ---
+d_break=1.849, d_form=1.344 -> Target CV=0.505
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/workspace/plumed_env/lib/libplumedKernel.so" +++
+Successfully finished window 3
