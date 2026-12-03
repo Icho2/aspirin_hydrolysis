@@ -1,0 +1,25 @@
+/usr/local/lib/python3.12/dist-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Found 62 .xyz windows in optimized_structures/k_5000_r6b1/flat (shard 8/31)
+Outputs -> windows_r6b1 | kappa = 1000.0,1000.0 | steps = 10000 | dt = 0.5 fs
+Using MACE-OFF23 MODEL for MACECalculator with /root/.cache/mace/MACE-OFF23_medium.model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+/usr/local/lib/python3.12/dist-packages/mace/calculators/mace.py:274: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+
+--- Window 1008 (9 of 62): cv1_+0.80_cv2_-1.30_k_5000.xyz ---
+cv1 = 1.729 - 0.958 = +0.771 | cv2 = 0.980 - 2.300 = -1.320
+/workspace/2_cv/umbrella_sampling.py:149: DeprecationWarning: Use thermalize_momenta
+  MaxwellBoltzmannDistribution(img, temperature_K=300)
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+/usr/local/lib/python3.12/dist-packages/ase/md/langevin.py:151: FutureWarning: The implementation of `fixcm=True` in `Langevin` does not strictly sample the correct NVT distributions. The deviations are typically small for large systems but can be more pronounced for small systems. Use `fixcm=False` together with `ase.constraints.FixCom`. `fixcm` is deprecated since ASE 3.28.0 and will be removed in a future release.
+  warnings.warn(msg, FutureWarning)
+Successfully finished window 1008
+
+--- Window 1039 (40 of 62): cv1_+0.88_cv2_-1.30_k_5000.xyz ---
+cv1 = 1.775 - 0.939 = +0.836 | cv2 = 0.978 - 2.297 = -1.319
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/opt/plumed/lib/libplumedKernel.so" +++
+Successfully finished window 1039

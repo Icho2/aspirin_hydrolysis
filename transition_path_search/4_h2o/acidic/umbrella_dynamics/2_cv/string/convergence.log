@@ -1,0 +1,91 @@
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_000: F max 1.677 eV (162 kJ/mol) at (+1.61, -1.21); dF(end - start) +1.049 eV
+  largest slide <theta> - z: 0.131 A (image 25)
+  string moved: max 0.0829 A, rms 0.0390 A  -> iter_001
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_001: F max 1.358 eV (131 kJ/mol) at (+1.66, -1.18); dF(end - start) +0.776 eV
+  largest slide <theta> - z: 0.128 A (image 25)
+  string moved: max 0.0488 A, rms 0.0329 A  -> iter_002
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_002: F max 0.820 eV (79 kJ/mol) at (+1.69, -1.14); dF(end - start) +0.537 eV
+  largest slide <theta> - z: 0.125 A (image 25)
+  string moved: max 0.0417 A, rms 0.0262 A  -> iter_003
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_003: F max 1.627 eV (157 kJ/mol) at (+1.79, +0.42); dF(end - start) +1.399 eV
+  largest slide <theta> - z: 0.131 A (image 28)
+  string moved: max 0.0319 A, rms 0.0232 A  -> iter_004
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_004: F max 0.908 eV (88 kJ/mol) at (+1.79, +0.44); dF(end - start) +0.679 eV
+  largest slide <theta> - z: 0.135 A (image 28)
+  string moved: max 0.0288 A, rms 0.0216 A  -> iter_005
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_005: F max 0.779 eV (75 kJ/mol) at (+1.79, +0.46); dF(end - start) +0.554 eV
+  largest slide <theta> - z: 0.111 A (image 25)
+  string moved: max 0.0279 A, rms 0.0209 A  -> iter_006
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_006: F max 0.610 eV (59 kJ/mol) at (+1.80, +0.48); dF(end - start) +0.379 eV
+  largest slide <theta> - z: 0.108 A (image 25)
+  string moved: max 0.0278 A, rms 0.0208 A  -> iter_007
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_007: F max 0.699 eV (67 kJ/mol) at (+1.80, +0.50); dF(end - start) +0.486 eV
+  largest slide <theta> - z: 0.095 A (image 25)
+  string moved: max 0.0244 A, rms 0.0187 A  -> iter_008
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_008: F max 0.878 eV (85 kJ/mol) at (+1.10, -2.81); dF(end - start) -0.209 eV
+  largest slide <theta> - z: 0.103 A (image 25)
+  string moved: max 0.0259 A, rms 0.0208 A  -> iter_009
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_009: F max 0.754 eV (73 kJ/mol) at (+1.12, -2.81); dF(end - start) -0.542 eV
+  largest slide <theta> - z: 0.147 A (image 24)
+  string moved: max 0.0225 A, rms 0.0179 A  -> iter_010
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_010: F max 0.793 eV (76 kJ/mol) at (+1.14, -2.81); dF(end - start) -0.289 eV
+  largest slide <theta> - z: 0.147 A (image 24)
+  string moved: max 0.0230 A, rms 0.0182 A  -> iter_011
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_011: F max 0.941 eV (91 kJ/mol) at (+1.78, -1.19); dF(end - start) -0.020 eV
+  largest slide <theta> - z: 0.138 A (image 24)
+  string moved: max 0.0204 A, rms 0.0171 A  -> iter_012
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_012: F max 1.033 eV (100 kJ/mol) at (+1.78, -1.17); dF(end - start) +0.147 eV
+  largest slide <theta> - z: 0.133 A (image 24)
+  string moved: max 0.0207 A, rms 0.0168 A  -> iter_013
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_013: F max 1.028 eV (99 kJ/mol) at (+1.79, -1.15); dF(end - start) +0.330 eV
+  largest slide <theta> - z: 0.127 A (image 24)
+  string moved: max 0.0211 A, rms 0.0174 A  -> iter_014
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+  open(os.path.join(d, "kappa.txt"), "w").write(f"{kappa}\n")
+  open(os.path.join(d, "start_index.txt"), "w").write(f"{start_index}\n")
+iter_014: F max 0.973 eV (94 kJ/mol) at (+1.79, -1.14); dF(end - start) +0.281 eV
+  largest slide <theta> - z: 0.125 A (image 24)
+  string moved: max 0.0174 A, rms 0.0146 A  -> iter_015
+densify from iter_015

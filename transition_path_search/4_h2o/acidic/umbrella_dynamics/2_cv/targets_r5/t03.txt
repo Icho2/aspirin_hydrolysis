@@ -1,0 +1,3 @@
+# Round 5: cv1 fixed 2.0, cv2 scan -1.0..0.5 every 0.1
+# cv1 cv2
++2.000 -0.700

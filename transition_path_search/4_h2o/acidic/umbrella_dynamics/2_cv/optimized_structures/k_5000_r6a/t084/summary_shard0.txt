@@ -1,0 +1,2 @@
+# target_cv1 target_cv2 cv1 cv2 converged file
++2.200 -0.960 +2.2006 -0.8872 1 cv1_+2.20_cv2_-0.96_k_5000.xyz
